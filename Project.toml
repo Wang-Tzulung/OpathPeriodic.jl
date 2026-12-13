@@ -1,0 +1,19 @@
+name = "OpathPeriodic"
+uuid = "adc750c5-e3f5-48bc-a37f-c1dc2cb93140"
+version = "0.1.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Opath = "e483b4e8-5d7e-497c-9a7c-a2ce4e882a06"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[compat]
+Opath = "0.1"
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
